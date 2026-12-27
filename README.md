@@ -89,16 +89,9 @@ PC (fefw-recomp):
 6. Atur bahasa game ke English, lalu buka game seperti biasa.
 7. Mau copot: matikan toggle mod-nya di menu Mods.
 
-Switch 2 (kaiHEN):
-
-1. Backup save data dulu sebelum pasang (jika ada).
-2. Pastikan kaiHEN di Switch 2 kamu sudah jalan dan firmware-nya 23.0.1 persis. Mod ini nggak memasang kaiHEN buat kamu.
-3. Download `Patchpoint-FE-Indo-v1.0-kaiHEN.zip`, lalu extract ke root SD card Switch 2 kamu. Root itu folder paling luar SD card, bukan di dalam folder lain.
-4. Hasilnya folder `kaihen` di root SD card, isinya `kaihen/contents/04007EF01F8AE000/romfs/Msg/USen/`. Kalau folder `kaihen` sudah ada, gabungkan isinya per folder daun, jangan Merge atau Replace folder luarnya.
-5. Zip-nya sendiri nggak perlu ikut masuk SD card.
-6. Atur bahasa game ke English, lalu buka game seperti biasa. Nggak ada tombol install atau build.
-7. Mau copot: hapus folder `kaihen/contents/04007ef01f8ae000/romfs/Msg` saja.
-8. Folder `exefs`, file `code_verification.bin`, dan `standin.seedswap` jangan dihapus.
+\1\nCara pakai: extract ke root SD card Switch 2 yang kaiHEN-nya sudah jalan, bahasa game English, buka game seperti biasa.
+Copot: hapus folder kaihen\contents\04007ef01f8ae000\romfs\Msg saja, isi lain di folder itu jangan dihapus.
+Syarat kaiHEN: firmware Switch 2 23.0.1 persis. Di bawahnya tidak bisa, firmware sesudahnya sudah menambal exploit. kaiHEN masih work in progress, risiko brick nyata, tulis apa adanya, jangan dijanjikan aman.
 
 ## Note
 
