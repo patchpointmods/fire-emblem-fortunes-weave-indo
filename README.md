@@ -2,7 +2,7 @@
 
 <h1 align="center">Fire Emblem: Fortune's Weave — Bahasa Indonesia</h1>
 
-<p align="center">Dialog, menu, tutorial, dan teks battle Fire Emblem: Fortune's Weave sekarang Bahasa Indonesia, buat PC lewat fefw-recomp dan Switch 2 lewat kaiHEN.</p>
+<p align="center">Dialog, menu, tutorial, dan teks battle Fire Emblem: Fortune's Weave sekarang Bahasa Indonesia, buat PC lewat launcher recomp dan Switch 2 lewat kaiHEN.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/release-v1.0-7C1D2E" alt="Release v1.0">
@@ -38,7 +38,7 @@ Screenshot:
 > **Yang perlu disiapkan**
 >
 > - 📌 **Bahasa game diatur ke English, mod ini menimpa slot bahasa USen.**
-> - 🕹️ PC: launcher fefw-recomp yang sudah jalan dengan copy game sendiri.
+> - 🕹️ PC: launcher recomp yang sudah jalan dengan copy game sendiri.
 > - ⚠️ **Switch 2: kaiHEN yang sudah jalan, firmware wajib 23.0.1 persis.** Di bawahnya nggak bisa, firmware sesudahnya sudah menambal exploit-nya.
 > - ⚠️ kaiHEN masih work in progress dan risiko brick-nya nyata, jadi jalur Switch 2 ini nggak dijanjikan aman.
 > - 💾 Backup save data dulu sebelum pasang (jika ada).
@@ -59,11 +59,11 @@ Catatan jujur versi ini:
 - Ini rilis awal v1.0, terjemahannya masih terus dicek.
 - Salah arti halus masih bisa ketemu di beberapa tempat.
 - Rilis ini cuma mod bahasa, nggak ada cheat di dalamnya.
-- Urusan FPS dan performa itu setting fefw-recomp, bukan dari mod ini.
+- Urusan FPS dan performa itu setting launcher recomp, bukan dari mod ini.
 
 ## Download yang mana?
 
-PC (fefw-recomp), download:
+PC (launcher recomp), download:
 
 ```
 Patchpoint-FE-Indo-v1.0.zip
@@ -79,11 +79,11 @@ Isi terjemahan dua paket ini sama persis, bedanya cuma cara pasangnya. Ambil sat
 
 ## Cara pasang
 
-PC (fefw-recomp):
+PC (launcher recomp):
 
 1. Backup save data dulu sebelum pasang (jika ada).
 2. Download `Patchpoint-FE-Indo-v1.0.zip`. Zip-nya jangan diekstrak, file di dalamnya jangan dibuka atau diubah.
-3. Buka launcher fefw-recomp, masuk ke menu Mods, lalu pilih Install...
+3. Buka launcher recomp, masuk ke menu Mods, lalu pilih Install...
 4. Pilih file zip yang baru kamu download.
 5. Nyalakan toggle mod-nya sampai posisinya on.
 6. Atur bahasa game ke English, lalu buka game seperti biasa.
