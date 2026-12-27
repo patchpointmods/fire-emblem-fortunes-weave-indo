@@ -40,7 +40,6 @@ Screenshot:
 > - 📌 **Bahasa game diatur ke English, mod ini menimpa slot bahasa USen.**
 > - 🕹️ PC: launcher recomp yang sudah jalan dengan copy game sendiri.
 > - ⚠️ **Switch 2: kaiHEN yang sudah jalan, firmware wajib 23.0.1 persis.** Di bawahnya nggak bisa, firmware sesudahnya sudah menambal exploit-nya.
-> - ⚠️ Risiko brick kaiHEN nyata, jadi jalur Switch 2 ini nggak dijanjikan aman.
 > - 💾 Backup save data dulu sebelum pasang (jika ada).
 > - 🎮 Copy game sendiri, isinya file mod saja.
 
@@ -91,12 +90,12 @@ PC (launcher recomp):
 
 \1\nCara pakai: extract ke root SD card Switch 2 yang kaiHEN-nya sudah jalan, bahasa game English, buka game seperti biasa.
 Copot: hapus folder kaihen\contents\04007ef01f8ae000\romfs\Msg saja, isi lain di folder itu jangan dihapus.
-Syarat kaiHEN: firmware Switch 2 23.0.1 persis. Di bawahnya tidak bisa, firmware sesudahnya sudah menambal exploit. Risiko brick nyata, tulis apa adanya, jangan dijanjikan aman.
+Syarat kaiHEN: firmware Switch 2 23.0.1 persis. Di bawahnya tidak bisa, firmware sesudahnya sudah menambal exploit.
 
 ## Note
 
 - Bahasa game wajib English, mod menimpa slot USen.
-- Switch 2 wajib kaiHEN di firmware 23.0.1 persis, risiko brick nyata.
+- Switch 2 wajib kaiHEN di firmware 23.0.1 persis.
 - Cuma file mod, tanpa ROM.
 - Mod gratis, yang beli berarti ketipu.
 
