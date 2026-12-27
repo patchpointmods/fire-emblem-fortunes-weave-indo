@@ -25,13 +25,13 @@
 Screenshot:
 
 <p align="center">
+<img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-3.jpg" width="49%" alt="KRITIS! 117 — teks battle Bahasa Indonesia">
 <img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-1.jpg" width="49%" alt="Naik level Hong Hua — Bahasa Indonesia">
-<img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-2.jpg" width="49%" alt="Tutorial Blaze Art — Bahasa Indonesia">
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-3.jpg" width="49%" alt="KRITIS! 117 — teks battle Bahasa Indonesia">
 <img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-4.jpg" width="49%" alt="Menu Serang — Bahasa Indonesia">
+<img src="https://raw.githubusercontent.com/patchpointmods/fire-emblem-fortunes-weave-indo/main/assets/fe-shot-2.jpg" width="49%" alt="Tutorial Blaze Art — Bahasa Indonesia">
 </p>
 
 > [!IMPORTANT]
